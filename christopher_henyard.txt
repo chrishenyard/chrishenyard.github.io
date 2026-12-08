@@ -1,0 +1,18 @@
+
+  [38;5;174m╭───────────────────────────────────────────╮[0m
+  [38;5;174m│[0m                                           [38;5;174m│[0m
+  [38;5;174m│[0m [1mChristopher Henyard[0m                       [38;5;174m│[0m
+  [38;5;174m│[0m AI and Principal Software Engineer        [38;5;174m│[0m
+  [38;5;174m│[0m Zero trust, security first                [38;5;174m│[0m
+  [38;5;174m│[0m                                           [38;5;174m│[0m
+  [38;5;174m│[0m [38;5;174mWeb       [0mhttps://chenyard.com            [38;5;174m│[0m
+  [38;5;174m│[0m [38;5;174mGitHub    [0mhttps://github.com/chrishenyard [38;5;174m│[0m
+  [38;5;174m│[0m [38;5;174mLinkedIn  [0mlinkedin.com/in/chrishenyard/   [38;5;174m│[0m
+  [38;5;174m│[0m                                           [38;5;174m│[0m
+  [38;5;174m│[0m   Goodyear, AZ USA                        [38;5;174m│[0m
+  [38;5;174m│[0m                                           [38;5;174m│[0m
+  [38;5;174m│[0m   You found the terminal version          [38;5;174m│[0m
+  [38;5;174m│[0m   so you're one step closer.              [38;5;174m│[0m
+  [38;5;174m│[0m                                           [38;5;174m│[0m
+  [38;5;174m╰───────────────────────────────────────────╯[0m
+
